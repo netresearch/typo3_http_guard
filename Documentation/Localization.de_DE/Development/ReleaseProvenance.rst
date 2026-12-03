@@ -43,7 +43,7 @@ installieren und starten keine Extension-Dateien.
     :caption: Vorhandene v0.1.1-Assets herunterladen
 
     gh release download v0.1.1 \
-        --repo netresearch/typo3_http_guard \
+        --repo lufox-digital/typo3_http_guard \
         --dir http-guard-0.1.1
     cd http-guard-0.1.1
 
@@ -52,12 +52,12 @@ installieren und starten keine Extension-Dateien.
 
     cosign verify-blob \
         --bundle nr-http-guard-0.1.1.zip.sigstore.json \
-        --certificate-identity "https://github.com/netresearch/typo3-ci-workflows/.github/workflows/release-typo3-extension.yml@refs/heads/main" \
+        --certificate-identity "https://github.com/lufox-digital/typo3-ci-workflows/.github/workflows/release-typo3-extension.yml@refs/heads/main" \
         --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
         nr-http-guard-0.1.1.zip
     cosign verify-blob \
         --bundle checksums.txt.sigstore.json \
-        --certificate-identity "https://github.com/netresearch/typo3-ci-workflows/.github/workflows/release-typo3-extension.yml@refs/heads/main" \
+        --certificate-identity "https://github.com/lufox-digital/typo3-ci-workflows/.github/workflows/release-typo3-extension.yml@refs/heads/main" \
         --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
         checksums.txt
     sha256sum --strict --check checksums.txt
