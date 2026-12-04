@@ -1,10 +1,10 @@
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: 2026 Netresearch DTT GmbH
+# SPDX-FileCopyrightText: 2026 Lufox Digital GmbH
 rules:
   unpinned-uses:
     config:
       policies:
-        # Netresearch's maintained reusable workflow contracts follow main.
+        # Lufox's maintained reusable workflow contracts follow main.
         # Third-party actions, including actions/*, remain fully SHA-pinned.
         'lufox-digital/.github/.github/workflows/auto-merge-deps.yml': ref-pin
         'lufox-digital/.github/.github/workflows/php-ci.yml': ref-pin

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: 2026 Netresearch DTT GmbH
+# SPDX-FileCopyrightText: 2026 Lufox Digital GmbH
 """Build only the public explorer assets, deriving rules from the runtime corpus."""
 import hashlib
 import json

@@ -1,6 +1,6 @@
 """Offline native teardown controls; no Docker process or network is used."""
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: 2026 Netresearch DTT GmbH
+# SPDX-FileCopyrightText: 2026 Lufox Digital GmbH
 
 from pathlib import Path
 import subprocess

@@ -62,7 +62,7 @@ pass counts or a compliance percentage. Alternate valid evidence is not
 reported as a new fix. A skip, external gate or criterion defect is not a
 pass. The fixed inventory is published with the source repository's
 `completion records
-<https://github.com/netresearch/typo3_http_guard/tree/main/Build/Reports/Assessment/completion>`_.
+<https://github.com/lufox-digital/typo3_http_guard/tree/main/Build/Reports/Assessment/completion>`_.
 Later remediation records add actual source bindings and evidence to each
 ID; they do not overwrite the frozen inventory or catalogs.
 The unchanged inventory file in those completion records has SHA-256
@@ -214,7 +214,7 @@ The first native initial suite passes 389 tests/3,255 assertions on its
 recorded tuple; three repeats share seed :literal:`1791577989`.
 
 The named `GitHub reference run
-<https://github.com/netresearch/typo3_http_guard/actions/runs/38000922527>`_
+<https://github.com/lufox-digital/typo3_http_guard/actions/runs/38000922527>`_
 measures **0.604912 ms p95 against 2 ms**: 500 samples after 30 warmups,
 64 IPv6 addresses and 128 profiles on Ubuntu 24.04/AMD EPYC 7763/PHP 8.5.11/
 Core 14.3.8/Guzzle 8.2.0. It excludes DNS, network and log-sink time. Its

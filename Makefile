@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: 2026 Netresearch DTT GmbH
+# SPDX-FileCopyrightText: 2026 Lufox Digital GmbH
 -include .Build/vendor/netresearch/typo3-ci-workflows/Makefile.include
 
 .PHONY: style fix-style static architecture fuzz mutation performance native package

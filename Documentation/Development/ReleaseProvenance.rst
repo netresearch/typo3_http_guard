@@ -10,7 +10,7 @@ Verified published alpha
 ========================
 
 `v0.1.1
-<https://github.com/netresearch/typo3_http_guard/releases/tag/v0.1.1>`_
+<https://github.com/lufox-digital/typo3_http_guard/releases/tag/v0.1.1>`_
 is bound to signed tag :literal:`v0.1.1` and source commit
 :literal:`3997089a259b6b919eed4e6c3bf7f6715b948ad1`. Its ten published
 assets are two source archives, two SBOMs, :file:`checksums.txt` and the
@@ -19,7 +19,7 @@ five matching Sigstore bundles. The registries carry version 0.1.1.
 The original publishing run created the release and registry packages but
 ended with a verification-command failure. The corrected
 `verification-only run 37964411091
-<https://github.com/netresearch/typo3_http_guard/actions/runs/37964411091>`_
+<https://github.com/lufox-digital/typo3_http_guard/actions/runs/37964411091>`_
 passed against the original immutable publisher. Its publication jobs were
 skipped and no assets were replaced. This is verification of an existing
 release, not a new release or an assertion that the original workflow
@@ -76,7 +76,7 @@ runners and derives the expected archive manifest with trusted verifier
 code while treating the old release source only as data. The exact
 verification logic is in
 `release.yml
-<https://github.com/netresearch/typo3_http_guard/blob/main/.github/workflows/release.yml>`_.
+<https://github.com/lufox-digital/typo3_http_guard/blob/main/.github/workflows/release.yml>`_.
 
 .. _release-provenance-scope:
 

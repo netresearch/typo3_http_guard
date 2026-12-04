@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// SPDX-FileCopyrightText: 2026 Netresearch DTT GmbH
+// SPDX-FileCopyrightText: 2026 Lufox Digital GmbH
 export const INPUT_KEYS=['target','method','addresses','deniedCidrs','endpointOrigin','allowedCidrs','methods','coreHosts'];
 export const METHODS=['GET','HEAD','POST','PUT','PATCH','DELETE','OPTIONS','CONNECT'];
 export function parseScenario(text){

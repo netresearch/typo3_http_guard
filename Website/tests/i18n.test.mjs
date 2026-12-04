@@ -23,7 +23,7 @@ test('Rendered target values do not get translated',()=>{
 });
 test('Every static English text node has a German translation or an explicit identifier exemption',()=>{
  const html=readFileSync(new URL('../../.Build/pages/index.html',import.meta.url),'utf8');
- const literal=/^(?:\d+|[→↗◐]|DE|EN|GET|HEAD|POST|PUT|PATCH|DELETE|OPTIONS|CONNECT|HTTP \/ HTTPS|IPv4|IPv6|IPv4 \+ IPv6|A \+ AAAA|10\.23\.4\.12\/32|2000::\/3|::ffff:192\.168\.1\.1|netresearch\/nr-http-guard|nr-http-guard|Netresearch DTT GmbH|GitHub ↗)$/;
+ const literal=/^(?:\d+|[→↗◐]|DE|EN|GET|HEAD|POST|PUT|PATCH|DELETE|OPTIONS|CONNECT|HTTP \/ HTTPS|IPv4|IPv6|IPv4 \+ IPv6|A \+ AAAA|10\.23\.4\.12\/32|2000::\/3|::ffff:192\.168\.1\.1|netresearch\/nr-http-guard|nr-http-guard|Lufox Digital GmbH|GitHub ↗)$/;
  const texts=[...html.matchAll(/>([^<>]+)</g)].map(m=>m[1].trim()).filter(Boolean);
  for(const text of texts)assert.ok(text in DE||literal.test(text),'Missing static German text: '+text);
 });

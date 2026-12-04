@@ -48,7 +48,7 @@ migrations or modifications to either project are included.
 
 ## Assets
 
-Code is MIT-licensed. Logo and branding: Netresearch DTT GmbH, CC-BY-SA-4.0,
+Code is MIT-licensed. Logo and branding: Lufox Digital GmbH, CC-BY-SA-4.0,
 subject to the original trademark rules. Raleway and Open Sans use the SIL Open
 Font License, reproduced in `assets/OFL.txt`. Source assets are self-hosted.
 The Raleway Latin subset has the internal family name `HTTP Guard Display`

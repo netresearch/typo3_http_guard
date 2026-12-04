@@ -16,8 +16,8 @@ with `git commit -S -s`. Describe the problem, resulting behavior, meaningful
 validation and remaining limitations. Keep captured originals and historical
 reports unchanged.
 
-The [Netresearch code of conduct](https://github.com/netresearch/.github/blob/main/CODE_OF_CONDUCT.md)
-applies. Use [GitHub issues](https://github.com/netresearch/typo3_http_guard/issues)
+The [Lufox code of conduct](https://github.com/lufox-digital/.github/blob/main/CODE_OF_CONDUCT.md)
+applies. Use [GitHub issues](https://github.com/lufox-digital/typo3_http_guard/issues)
 for bugs and feature requests. Report vulnerabilities privately through
 [SECURITY.md](SECURITY.md). Ownership routing is defined in
 [CODEOWNERS](.github/CODEOWNERS); the current verified maintainer is

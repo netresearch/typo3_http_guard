@@ -136,7 +136,7 @@ fixed Guzzle 8 snapshot. They establish behavior for those actual versions,
 without claiming execution against future compatible releases.
 
 The subsequent `test-counter correction
-<https://github.com/netresearch/typo3_http_guard/pull/3>`_ changes only the
+<https://github.com/lufox-digital/typo3_http_guard/pull/3>`_ changes only the
 test fixtures and assertions. No-contact checks compare cumulative TCP and
 HTTP counters across all four destinations; asynchronous cleanup of an
 earlier connection can change its active/closed counters without creating
@@ -178,7 +178,7 @@ Preflight checks verify the declared ranges and fixture consistency;
 installed-runtime checks inspect the real resolved Core/SDK capabilities.
 Current source bindings and execution reports are recorded in the
 `semantic compatibility evidence
-<https://github.com/netresearch/typo3_http_guard/tree/main/Build/Reports/Assessment/review-loop/semantic-runtime>`_.
+<https://github.com/lufox-digital/typo3_http_guard/tree/main/Build/Reports/Assessment/review-loop/semantic-runtime>`_.
 Local results and committed workflow definitions do not establish success
 of a later remote run against another commit.
 

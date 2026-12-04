@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// SPDX-FileCopyrightText: 2026 Netresearch DTT GmbH
+// SPDX-FileCopyrightText: 2026 Lufox Digital GmbH
 export const DE = {
  'Loopback CIDRs need allowLoopback and an exact /32 or /128, even when another address is requested.':'Loopback-CIDRs benötigen allowLoopback und eine exakte /32- oder /128-Freigabe, auch wenn eine andere Adresse angefragt wird.',
  'Unused loopback CIDR invalidates profile':'Ungenutzter Loopback-CIDR macht das Profil ungültig','Mapped endpoint CIDR rejected':'Eingebetteter Endpunkt-CIDR abgelehnt',
@@ -79,8 +79,8 @@ export const DE = {
  'Prototype simplifications: one simulated endpoint, optional exact-host Core allowlist, no profile expiry or ownership workflow, no redirects or transport options. CONNECT and TRACE are rejected. Unknown environment-specific routing and custom NAT64 prefixes require operator controls. All inputs remain in memory; exporting or copying is explicit. No analytics, target fetches or DNS requests.':'Vereinfachungen: ein simulierter Endpunkt, optionale Core-Allowlist mit exakten Hosts, kein Profilablauf und keine Zuständigkeitsverwaltung, keine Redirects oder Transportoptionen. CONNECT und TRACE werden abgelehnt. Eigenes Routing und eigene NAT64-Präfixe erfordern zusätzliche Betreiberregeln. Alle Eingaben bleiben im Arbeitsspeicher; Export und Kopieren erfolgen ausdrücklich. Keine Analyse-Dienste, Zielabfragen oder DNS-Anfragen.',
  'Engineering secure connections.':'Sichere Verbindungen entwickeln.','nr-http-guard · Interactive planning prototype':'nr-http-guard · Interaktiver Regel-Explorer',
  'Enable JavaScript to use this local policy simulation.':'JavaScript aktivieren, um die lokale Regelsimulation zu verwenden.',
- 'Explore SSRF address classifications and scoped outbound policies for the Netresearch TYPO3 extension.':'SSRF-Adressklassen und gezielte Freigaberegeln für ausgehende Anfragen der Netresearch-TYPO3-Extension erkunden.',
- 'Netresearch website':'Netresearch-Website','Switch color theme':'Farbschema wechseln','Switch to dark theme':'Dunkles Farbschema aktivieren','Switch to light theme':'Helles Farbschema aktivieren',
+ 'Explore SSRF address classifications and scoped outbound policies for the Lufox TYPO3 extension.':'SSRF-Adressklassen und gezielte Freigaberegeln für ausgehende Anfragen der Lufox-TYPO3-Extension erkunden.',
+ 'Lufox website':'Lufox-Website','Switch color theme':'Farbschema wechseln','Switch to dark theme':'Dunkles Farbschema aktivieren','Switch to light theme':'Helles Farbschema aktivieren',
  'Explorer views':'Ansichten des Explorers','Representative scenarios':'Beispielszenarien','HTTP method':'HTTP-Methode',
  'e.g. 8.8.8.0/24 or 2001:4860::/32':'z. B. 8.8.8.0/24 oder 2001:4860::/32','Try loopback, NAT64, 192.168…':'Zum Beispiel Loopback, NAT64, 192.168…','Language':'Sprache',
  'Public IPv6':'Öffentliches IPv6','Global unicast':'Globales Unicast','Local machine':'Lokaler Rechner','Internal ERP':'Internes ERP','Scoped exception':'Gezielte Ausnahme','Cloud metadata':'Cloud-Metadaten','Immutable deny':'Festes Verbot','Mixed DNS':'Gemischtes DNS','One bad candidate':'Eine unzulässige Adresse','Mapped IPv4':'Eingebettetes IPv4','Same IPv4 policy':'Gleiche IPv4-Regeln',

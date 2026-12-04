@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: 2026 Netresearch DTT GmbH
+# SPDX-FileCopyrightText: 2026 Lufox Digital GmbH
 name: Security
 on:
   pull_request:
@@ -23,7 +23,7 @@ jobs:
       auto-approve-require-write: true
       security-controls-path: Documentation/Development/Assessment.rst
       auto-approve-message: >-
-        Automated approval for a repository maintainer PR. The separate CI, Verification and Security gates must pass before merge. This is not independent human security approval. See the [documented controls](https://github.com/netresearch/typo3_http_guard/blob/${{ github.event.pull_request.head.sha }}/Documentation/Development/Assessment.rst).
+        Automated approval for a repository maintainer PR. The separate CI, Verification and Security gates must pass before merge. This is not independent human security approval. See the [documented controls](https://github.com/lufox-digital/typo3_http_guard/blob/${{ github.event.pull_request.head.sha }}/Documentation/Development/Assessment.rst).
   dependency-audit-and-sast:
     uses: lufox-digital/typo3-ci-workflows/.github/workflows/security.yml@main
     permissions:

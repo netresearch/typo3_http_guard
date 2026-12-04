@@ -4,7 +4,7 @@
 Repository assessment
 =====================
 
-The repository is assessed using Netresearch's automated assessment,
+The repository is assessed using Lufox's automated assessment,
 TYPO3 conformance and enterprise readiness skills. The initial assessment
 is bound to commit ``7a3a39bbaa763eb876ff4c9cdc743b689c557590``.
 It evaluates the source and repository settings separately from the earlier
@@ -59,7 +59,7 @@ model-review section are executed separately and all pass.
 The source repository records raw mechanical results, per-checkpoint agent
 reviews, applicability decisions and measurements under
 `Build/Reports/Assessment
-<https://github.com/netresearch/typo3_http_guard/tree/main/Build/Reports/Assessment>`_.
+<https://github.com/lufox-digital/typo3_http_guard/tree/main/Build/Reports/Assessment>`_.
 These optional development records are excluded from the extension ZIP.
 
 A subsequent full conformance and enterprise checkpoint run records 109
@@ -118,7 +118,7 @@ directory is consolidated into the manual.
 
 README, contributor instructions, security policy and other active project
 prose use English. Repository labels and topics follow the corresponding
-Netresearch TYPO3 extension conventions. Source headers retain the existing
+Lufox TYPO3 extension conventions. Source headers retain the existing
 GPL-2.0-or-later extension and MIT embedded-kernel licensing.
 
 Production metadata uses PHP :literal:`^8.2` and Core
@@ -130,12 +130,12 @@ semantic-contract proof.
 
 GitHub enforces signed commits and the CI, Verification and Security gates,
 including for administrators. The ``t3x-pull-request`` ruleset follows the
-Netresearch TYPO3 extension convention: contributors need one approval and
+Lufox TYPO3 extension convention: contributors need one approval and
 reviews are dismissed on new commits; administrators, Renovate and Dependabot
 have a bypass for that rule only through pull requests. This does not bypass
 the required checks or signed commits.
 
-The shared Netresearch PR quality workflow provides automated approval for
+The shared Lufox PR quality workflow provides automated approval for
 non-draft, same-repository PRs whose author has write or administrator access.
 Fork PRs receive no automated approval. This is an automated repository
 approval, not evidence of human security review. Authorized alpha merging
@@ -231,7 +231,7 @@ its newly measured results are reconciled separately; syntax linting alone
 is not a style check, and targeted mutants are not a general MSI.
 The release workflow verifies artifact signatures, provenance and registry
 publication separately. Consult the
-`release status <https://github.com/netresearch/typo3_http_guard/releases>`_
+`release status <https://github.com/lufox-digital/typo3_http_guard/releases>`_
 for the actual publication outcomes; registering a documentation webhook
 does not by itself prove that TYPO3 has approved and rendered the manual.
 The named GitHub policy reference measures 0.604912 ms p95 against 2 ms.

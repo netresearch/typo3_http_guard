@@ -9,7 +9,7 @@ under MIT. Its MIT license and copyright notices are preserved; see
 second package.
 
 The unchanged Netresearch logo at `Resources/Public/Icons/Extension.svg` is
-copyright Netresearch DTT GmbH and licensed under
+copyright Lufox Digital GmbH and licensed under
 [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 Its source license and attribution notices are retained in the SVG.
 

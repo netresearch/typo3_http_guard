@@ -9,7 +9,7 @@ Projektprüfung
 Quellstände und Messarten
 ========================
 
-Die ursprüngliche Prüfung mit den Netresearch-Skills Automated Assessment,
+Die ursprüngliche Prüfung mit den Lufox-Skills Automated Assessment,
 TYPO3 Conformance und Enterprise Readiness gehört zum Commit
 :literal:`7a3a39bbaa763eb876ff4c9cdc743b689c557590`. Mechanische Ergebnisse,
 Agentenreviews, Anwendbarkeitsentscheidungen und Laufzeitmessungen bleiben

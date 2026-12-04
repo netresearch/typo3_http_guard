@@ -11,7 +11,7 @@ Unveränderter ursprünglicher Prüfbericht
 
 Der ursprüngliche
 `Prüfbericht am Commit 7a3a39b
-<https://github.com/netresearch/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/docs/Pruefbericht.md>`_
+<https://github.com/lufox-digital/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/docs/Pruefbericht.md>`_
 bleibt mit seinen Quellständen, Locks und Archivversionen erhalten. Die
 vollständige englische Fassung im Handbuch bewahrt alle Messwerte und
 Verweise. Das Verschieben oder Übersetzen des Berichts ist kein neuer

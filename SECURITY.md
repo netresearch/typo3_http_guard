@@ -23,12 +23,12 @@ for assessing production use alongside [the operations manual](Documentation/Ope
 ## Private reporting
 
 Report vulnerabilities through
-[GitHub private vulnerability reporting](https://github.com/netresearch/typo3_http_guard/security/advisories/new).
+[GitHub private vulnerability reporting](https://github.com/lufox-digital/typo3_http_guard/security/advisories/new).
 Do not put exploit details, private endpoints, credentials or customer data in a
 public issue. Include the exact source commit, PHP/Core/SDK tuple, policy mode,
 a minimal redacted configuration and a reproducible request or test.
 
-The [Netresearch security policy](https://github.com/netresearch/.github/blob/main/SECURITY.md)
+The [Lufox security policy](https://github.com/lufox-digital/.github/blob/main/SECURITY.md)
 defines acknowledgment and coordinated disclosure. It states acknowledgment
 within two business days and a fix or mitigation target of ten business days,
 depending on severity. This alpha does not advertise a stable-version support
@@ -76,7 +76,7 @@ The release workflow can publish GitHub artifacts, TER and Packagist packages an
 request a TYPO3 documentation build. A successful signature check does not prove
 registry or manual publication. The signed v0.1.1 archives, payload signatures,
 checksums and archive provenance were independently verified by
-[run 37964411091](https://github.com/netresearch/typo3_http_guard/actions/runs/37964411091).
+[run 37964411091](https://github.com/lufox-digital/typo3_http_guard/actions/runs/37964411091).
 This verification-only run did not republish or replace the release assets.
 
 The release SBOMs are supplemental repository inventories; separate production

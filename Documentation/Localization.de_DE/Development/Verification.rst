@@ -167,7 +167,7 @@ die früheren klassischen Ergebnisse behalten ihre historische Quellbindung.
 Die aktuellen Berichte und Quellbindungen liegen
 im
 `Nachweisverzeichnis
-<https://github.com/netresearch/typo3_http_guard/tree/main/Build/Reports/Assessment/review-loop/semantic-runtime>`_.
+<https://github.com/lufox-digital/typo3_http_guard/tree/main/Build/Reports/Assessment/review-loop/semantic-runtime>`_.
 
 Bei der früheren Factory-Modulübergabe laufen auf den echten Guzzle-Versionen
 7.15.3, 7.15.5 und 8.2.0 jeweils
