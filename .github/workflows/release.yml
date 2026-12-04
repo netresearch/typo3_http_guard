@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: 2026 Netresearch DTT GmbH
+# SPDX-FileCopyrightText: 2026 Lufox Digital GmbH
 name: Release
 
 on:
@@ -185,8 +185,8 @@ jobs:
           RUN_ID: ${{ needs.verify-tag.outputs.publication-run-id }}
           TAG: ${{ needs.verify-tag.outputs.tag }}
           SOURCE_SHA: ${{ needs.verify-tag.outputs.source-sha }}
-          SIGNER_WORKFLOW: netresearch/typo3-ci-workflows/.github/workflows/release-typo3-extension.yml
-          SIGNER_ID: https://github.com/netresearch/typo3-ci-workflows/.github/workflows/release-typo3-extension.yml@refs/heads/main
+          SIGNER_WORKFLOW: lufox-digital/typo3-ci-workflows/.github/workflows/release-typo3-extension.yml
+          SIGNER_ID: https://github.com/lufox-digital/typo3-ci-workflows/.github/workflows/release-typo3-extension.yml@refs/heads/main
         shell: bash
         run: |
           set -euo pipefail

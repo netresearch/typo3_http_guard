@@ -49,7 +49,7 @@ ohne eigene Policy-Konfiguration.
 
 Das TER-Paket enthält die Extension-Dateien direkt auf der Archivebene.
 Die Quellarchive aus den
-`GitHub-Releases <https://github.com/netresearch/typo3_http_guard/releases>`_
+`GitHub-Releases <https://github.com/lufox-digital/typo3_http_guard/releases>`_
 enthalten einen Ordner :file:`nr-http-guard/`. Beide Archive enthalten kein
 zusätzliches Vendor-Verzeichnis. Die offizielle TYPO3-Installation stellt
 Guzzle, PSR-Komponenten und Symfony bereit.

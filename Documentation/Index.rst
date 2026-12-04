@@ -140,7 +140,7 @@ This manual is sufficient to install and operate the extension.
 .. card-grid::
     :columns: 1
 
-    .. card:: [n] A Netresearch extension
+    .. card:: [n] A Lufox extension
 
         .. image:: /Images/netresearch-underline.svg
             :alt:
@@ -148,7 +148,7 @@ This manual is sufficient to install and operate the extension.
             :class: no-border
 
         Professional TYPO3 development, integration and consulting
-        by Netresearch DTT GmbH.
+        by Lufox Digital GmbH.
 
-        .. card-footer:: `netresearch.de <https://www.netresearch.de>`__
+        .. card-footer:: `lufox.de <https://www.lufox.de/>`__
             :button-style: btn btn-secondary stretched-link

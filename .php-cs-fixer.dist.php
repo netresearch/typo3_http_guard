@@ -2,7 +2,7 @@
 
 /*
  * SPDX-License-Identifier: GPL-2.0-or-later
- * SPDX-FileCopyrightText: 2026 Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: 2026 Lufox Digital GmbH
  */
 
 declare(strict_types=1);
@@ -26,7 +26,7 @@ $rules                            = array_merge(
     [
         '@PER-CS3x0:risky' => true,
         'header_comment'   => [
-            'header'       => 'SPDX-License-Identifier: ' . ($kernel ? 'MIT' : 'GPL-2.0-or-later') . "\nSPDX-FileCopyrightText: 2026 Netresearch DTT GmbH",
+            'header'       => 'SPDX-License-Identifier: ' . ($kernel ? 'MIT' : 'GPL-2.0-or-later') . "\nSPDX-FileCopyrightText: 2026 Lufox Digital GmbH",
             'comment_type' => 'comment',
             'location'     => 'after_open',
             'separate'     => 'both',

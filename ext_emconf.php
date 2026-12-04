@@ -2,11 +2,11 @@
 
 /**
  * SPDX-License-Identifier: GPL-2.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  */
 $EM_CONF[$_EXTKEY] = [
     'title' => 'HTTP Guard',
-    'description' => 'Controlled outbound HTTP protection for qualified TYPO3 client combinations - by Netresearch',
+    'description' => 'Controlled outbound HTTP protection for qualified TYPO3 client combinations - by Lufox',
     'category' => 'services',
     'state' => 'alpha',
     'version' => '0.1.4',
@@ -21,7 +21,7 @@ $EM_CONF[$_EXTKEY] = [
         'conflicts' => [],
         'suggests' => [],
     ],
-    'author' => 'Netresearch DTT GmbH',
-    'author_email' => 'typo3@netresearch.de',
-    'author_company' => 'Netresearch DTT GmbH',
+    'author' => 'Lufox Digital GmbH',
+    'author_email' => 'typo3@lufox.de',
+    'author_company' => 'Lufox Digital GmbH',
 ];

@@ -8,7 +8,7 @@ Dependencies and security status
     This page translates the dependency report recorded on 9 October 2026.
     Its source is the unchanged
     `German report at commit 7a3a39b
-    <https://github.com/netresearch/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/docs/Abhaengigkeiten.md>`_.
+    <https://github.com/lufox-digital/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/docs/Abhaengigkeiten.md>`_.
     Historical findings are bound to its recorded package revisions.
     The separate current-resolution section below records the new audit;
     the translated historical report is preserved after that section.
@@ -26,7 +26,7 @@ SVG advisories. These patches were the minimum Core versions until
 November 2026. The Composer range is now :literal:`^13.4.12 || ^14.3`:
 Core 13.4.12 is the first 13.4 release with the four-argument
 :literal:`RequestFactory::request()` that the guarded factory requires. As in
-other Netresearch extensions, keeping Core on a patched release is the
+other Lufox extensions, keeping Core on a patched release is the
 responsibility of the installation. The extension does not use, alias,
 replace or modify the framework's sanitizer dependency.
 
@@ -46,7 +46,7 @@ capabilities before generating a CycloneDX SBOM. Each Core job preserves its own
 lock, SBOM and audit JSON. The audit fails on any vulnerability advisory or
 an unavailable audit service; abandoned-package metadata is reported
 separately. The recorded main run
-`37964357280 <https://github.com/netresearch/typo3_http_guard/actions/runs/37964357280>`_
+`37964357280 <https://github.com/lufox-digital/typo3_http_guard/actions/runs/37964357280>`_
 passes both production-graph jobs at :literal:`e2e125f`. This is a source-bound
 remote execution; later edits require new applicable checks before merge.
 
@@ -68,7 +68,7 @@ actual patched-Core runtime results are recorded in
 Active fixture manifests live under :file:`Build/Fixtures/`. The original
 twelve manifests and twelve lock files remain byte-for-byte in the
 `historical archive records
-<https://github.com/netresearch/typo3_http_guard/blob/3f929ae8794ca04ab3dd25627e94d601a2db23e0/evidence/packaging/composer-locks/README.md>`_
+<https://github.com/lufox-digital/typo3_http_guard/blob/3f929ae8794ca04ab3dd25627e94d601a2db23e0/evidence/packaging/composer-locks/README.md>`_
 and verified external source archive, with original-path and SHA256 mappings.
 They describe historical runs and are never active installation inputs.
 Historical audit output and Git history remain unchanged.
@@ -142,7 +142,7 @@ The recorded local Ubuntu 24.04 execution used libcurl 8.5.0 from package
 `USN-8820-1 <https://ubuntu.com/security/notices/USN-8820-1>`_.
 The notice was published on 24 September 2026. Package and changelog
 records remain in the `historical runtime-security evidence
-<https://github.com/netresearch/typo3_http_guard/blob/3f929ae8794ca04ab3dd25627e94d601a2db23e0/evidence/runtime-security/ubuntu-curl-changelog.txt>`_.
+<https://github.com/lufox-digital/typo3_http_guard/blob/3f929ae8794ca04ab3dd25627e94d601a2db23e0/evidence/runtime-security/ubuntu-curl-changelog.txt>`_.
 This demonstrates that package revision; it does not replace a later check
 of all vendor advisories.
 
@@ -178,9 +178,9 @@ development and release, checked and supplied as a versioned corpus. The
 request path does not download security lists from the Internet.
 
 The historical `twelve-cell kernel matrix
-<https://github.com/netresearch/typo3_http_guard/blob/3f929ae8794ca04ab3dd25627e94d601a2db23e0/verification/evidence/extension-matrix/README.md>`_
+<https://github.com/lufox-digital/typo3_http_guard/blob/3f929ae8794ca04ab3dd25627e94d601a2db23e0/verification/evidence/extension-matrix/README.md>`_
 and `three audited fixture locks
-<https://github.com/netresearch/typo3_http_guard/blob/3f929ae8794ca04ab3dd25627e94d601a2db23e0/verification/dependencies/combined-kernel/README.md>`_
+<https://github.com/lufox-digital/typo3_http_guard/blob/3f929ae8794ca04ab3dd25627e94d601a2db23e0/verification/dependencies/combined-kernel/README.md>`_
 retain their recorded sources. Current preparation is under
 :file:`Build/Fixtures/`. No test arrangement installs a second HTTP Guard
 production library; the operational manual belongs to the extension.

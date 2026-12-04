@@ -8,7 +8,7 @@ Qualification snapshots
     This page translates the recorded qualification report dated 9 October
     2026. Its source is the unchanged
     `German report at commit 7a3a39b
-    <https://github.com/netresearch/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/docs/Pruefbericht.md>`_.
+    <https://github.com/lufox-digital/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/docs/Pruefbericht.md>`_.
     Counts and results below belong to the source revisions, dependency locks
     and archives recorded in that report. Translating and moving the report
     does not claim another execution against subsequent repository changes.
@@ -66,7 +66,7 @@ that fresh remote GitHub jobs have already passed.
 Current source bindings, runtime summaries and review corrections are kept
 in the source repository's
 `review-loop evidence
-<https://github.com/netresearch/typo3_http_guard/tree/main/Build/Reports/Assessment/review-loop>`_.
+<https://github.com/lufox-digital/typo3_http_guard/tree/main/Build/Reports/Assessment/review-loop>`_.
 These optional reports are excluded from the installable ZIP. The historical
 counts below retain their original source, dependencies and archive revisions.
 
@@ -81,10 +81,10 @@ complete manual. No additional HTTP Guard library package is required. The
 explicit user requirement supersedes the packaging proposal in ADR-0002;
 the recorded
 `decision
-<https://github.com/netresearch/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/evidence/packaging/single-package-decision.md>`_
+<https://github.com/lufox-digital/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/evidence/packaging/single-package-decision.md>`_
 and
 `source layout map
-<https://github.com/netresearch/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/evidence/packaging/source-layout-map.json>`_
+<https://github.com/lufox-digital/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/evidence/packaging/source-layout-map.json>`_
 document that change. The original eight specifications and fourteen ADRs
 remain unchanged.
 
@@ -105,14 +105,14 @@ Recorded execution against the combined source
         7.15.3 / 2.5.2 / 2.13.0, matches the official classic Core archives.
         See the
         `matrix report
-        <https://github.com/netresearch/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/verification/evidence/extension-matrix/README.md>`_.
+        <https://github.com/lufox-digital/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/verification/evidence/extension-matrix/README.md>`_.
     * - Targeted protection faults
       - All **18** mutants detected: six targeted faults for each of the
         three SDK tuples. Evidence requires a failing test, an actual
         additional HTTP contact and a native attempt or bypassed leaf call.
         The root agent independently recalculated all witnesses. See the
         `mutation report
-        <https://github.com/netresearch/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/verification/evidence/extension-mutations/README.md>`_.
+        <https://github.com/lufox-digital/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/verification/evidence/extension-mutations/README.md>`_.
     * - TYPO3 with Composer
       - Four real Core/SDK instances: **168 processes and 140 bootstrap
         checks**, plus 156 offline checks without additional TCP or
@@ -137,7 +137,7 @@ Recorded execution against the combined source
         contained exactly one production manifest, core classes, its own
         policy data, licenses and manual. See the
         `packaging evidence
-        <https://github.com/netresearch/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/evidence/packaging/README.md>`_.
+        <https://github.com/lufox-digital/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/evidence/packaging/README.md>`_.
     * - Combined unit suite
       - **96 tests / 1,173 assertions** with actual Core 14 / G7 and
         Core 14 / G8 dependencies. Root PHPUnit loads the adapter and the
@@ -154,7 +154,7 @@ Recorded execution against the combined source
         applied cleanly to the recorded base commit; all overlay hashes
         matched. See the
         `Vault evidence
-        <https://github.com/netresearch/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/integrations/nr-vault/EVIDENCE.md>`_.
+        <https://github.com/lufox-digital/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/integrations/nr-vault/EVIDENCE.md>`_.
     * - Documentation
       - Complete manual directly in the recorded package: **13 RST pages
         and three PHP examples**, :file:`guides.xml` and license notices.
@@ -162,7 +162,7 @@ Recorded execution against the combined source
         checked against the actual GuardConfig, interfaces and PolicyEngine;
         four invalid inputs were rejected, with no destination HTTP. See the
         `documentation report
-        <https://github.com/netresearch/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/evidence/packaging/documentation-report.json>`_.
+        <https://github.com/lufox-digital/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/evidence/packaging/documentation-report.json>`_.
 
 The new kernel cell manifests were also independently compared with their
 recorded source files: **3,192 entries, no mismatches**. Exceptions alone

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Verify the exact public synthetic TLS fixtures before narrow scanner exclusions."""
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: 2026 Netresearch DTT GmbH
+# SPDX-FileCopyrightText: 2026 Lufox Digital GmbH
 
 import argparse
 import errno

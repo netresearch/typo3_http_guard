@@ -1,6 +1,6 @@
 {
   "name": "netresearch/nr-http-guard",
-  "description": "HTTP Guard - Controlled outbound HTTP protection for qualified TYPO3 client combinations - by Netresearch",
+  "description": "HTTP Guard - Controlled outbound HTTP protection for qualified TYPO3 client combinations - by Lufox",
   "type": "typo3-cms-extension",
   "license": "GPL-2.0-or-later",
   "require": {
@@ -44,16 +44,16 @@
       "config": "Build/captainhook.json"
     }
   },
-  "homepage": "https://github.com/netresearch/typo3_http_guard",
+  "homepage": "https://github.com/lufox-digital/typo3_http_guard",
   "support": {
-    "issues": "https://github.com/netresearch/typo3_http_guard/issues",
-    "source": "https://github.com/netresearch/typo3_http_guard",
-    "docs": "https://github.com/netresearch/typo3_http_guard/tree/main/Documentation"
+    "issues": "https://github.com/lufox-digital/typo3_http_guard/issues",
+    "source": "https://github.com/lufox-digital/typo3_http_guard",
+    "docs": "https://github.com/lufox-digital/typo3_http_guard/tree/main/Documentation"
   },
   "authors": [
     {
-      "name": "Netresearch DTT GmbH",
-      "homepage": "https://www.netresearch.de/",
+      "name": "Lufox Digital GmbH",
+      "homepage": "https://www.lufox.de/",
       "role": "Maintainer"
     }
   ],

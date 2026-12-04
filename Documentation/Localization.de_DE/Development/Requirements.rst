@@ -204,8 +204,8 @@ geprüften externen Quellarchiv erhalten (SHA-256 unten). Dieses Handbuch
 kopiert weder widersprüchliche alte API-Entwürfe noch historische Pass-Status.
 
 * `Originalspezifikationen und vorgeschlagene ADRs
-  <https://github.com/netresearch/typo3_http_guard/blob/3f929ae8794ca04ab3dd25627e94d601a2db23e0/specification/README.md>`_
+  <https://github.com/lufox-digital/typo3_http_guard/blob/3f929ae8794ca04ab3dd25627e94d601a2db23e0/specification/README.md>`_
 * `Originalledger mit vollständigen 45-/84-Zuordnungen
-  <https://github.com/netresearch/typo3_http_guard/blob/3f929ae8794ca04ab3dd25627e94d601a2db23e0/verification/requirements-and-tests.md>`_
+  <https://github.com/lufox-digital/typo3_http_guard/blob/3f929ae8794ca04ab3dd25627e94d601a2db23e0/verification/requirements-and-tests.md>`_
 
 :literal:`2e417da29df5348e284a93f1db96b2a067426dc5ce4e7ee74f978375d6eb34c9`

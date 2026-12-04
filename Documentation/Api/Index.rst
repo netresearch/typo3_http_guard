@@ -168,7 +168,7 @@ a public resource permission, or vice versa.
 Secret retrieval, auditing, masking, size limits and Vault's existing
 cancellation and streaming semantics remain the adapter's responsibility.
 The `reference migration and recorded evidence
-<https://github.com/netresearch/typo3_http_guard/blob/3f929ae8794ca04ab3dd25627e94d601a2db23e0/integrations/nr-vault/EVIDENCE.md>`_
+<https://github.com/lufox-digital/typo3_http_guard/blob/3f929ae8794ca04ab3dd25627e94d601a2db23e0/integrations/nr-vault/EVIDENCE.md>`_
 remain attached to that historical revision. This extension ships no Vault
 overlay and does not deploy or freshly qualify nr-vault. Ordinary TYPO3
 RequestFactory protection requires no Vault migration.

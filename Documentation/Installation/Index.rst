@@ -46,7 +46,7 @@ default protection without a custom policy.
 
 The TER package contains extension files directly at its root.
 The source archives from
-`GitHub releases <https://github.com/netresearch/typo3_http_guard/releases>`_
+`GitHub releases <https://github.com/lufox-digital/typo3_http_guard/releases>`_
 contain one :file:`nr-http-guard/` directory. Neither archive includes an
 additional vendor directory. The official TYPO3 installation supplies
 Guzzle, PSR components and Symfony.

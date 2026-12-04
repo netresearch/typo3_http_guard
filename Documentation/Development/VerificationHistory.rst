@@ -32,7 +32,7 @@ production PHP diffs specifically check the revised package and fixtures.
 Unchanged historical execution manifests retain their original paths and
 hashes. The source layout map relates them to the newer layout. The
 `recorded requirement ledger
-<https://github.com/netresearch/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/verification/requirements-and-tests.md>`_
+<https://github.com/lufox-digital/typo3_http_guard/blob/7a3a39bbaa763eb876ff4c9cdc743b689c557590/verification/requirements-and-tests.md>`_
 preserves all 45 original requirements, 84 scenarios and eight invariants;
 it explains the boundary between a framework-independent core and an
 installable package. The active overview and current test entry points are

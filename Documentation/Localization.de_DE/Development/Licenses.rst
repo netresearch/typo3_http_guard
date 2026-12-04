@@ -31,7 +31,7 @@ Netresearch-Logo
 ===============
 
 Das unveränderte Logo unter :file:`Resources/Public/Icons/Extension.svg`
-steht unter Copyright von Netresearch DTT GmbH und ist unter
+steht unter Copyright von Lufox Digital GmbH und ist unter
 `CC-BY-SA-4.0 <https://creativecommons.org/licenses/by-sa/4.0/>`_ lizenziert.
 Die ursprünglichen Lizenz- und Urheberhinweise bleiben im SVG erhalten.
 
@@ -54,7 +54,7 @@ und die
 Zusätzliche Metadaten-Sperren sind in denselben Quellenmetadaten begründet.
 Die jeweilige Quelllizenz und Rechte an aufgezeichnetem Drittmaterial
 bleiben bestehen. `Originale Spezifikationen und ADRs
-<https://github.com/netresearch/typo3_http_guard/blob/3f929ae8794ca04ab3dd25627e94d601a2db23e0/specification/README.md>`_
+<https://github.com/lufox-digital/typo3_http_guard/blob/3f929ae8794ca04ab3dd25627e94d601a2db23e0/specification/README.md>`_
 bleiben in Git-Historie und externem Quellarchiv unverändert erhalten.
 Dieses Handbuch ändert ihre ursprünglichen Aussagen nicht nachträglich.
 

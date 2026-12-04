@@ -10,7 +10,7 @@ Veröffentlichtes und geprüftes Alpha-Release
 ==========================================
 
 `v0.1.1
-<https://github.com/netresearch/typo3_http_guard/releases/tag/v0.1.1>`_
+<https://github.com/lufox-digital/typo3_http_guard/releases/tag/v0.1.1>`_
 gehört zum signierten Tag und Quellcommit
 :literal:`3997089a259b6b919eed4e6c3bf7f6715b948ad1`. Die zehn Assets bestehen
 aus zwei Quellarchiven, zwei SBOMs, :file:`checksums.txt` und den fünf
@@ -19,7 +19,7 @@ passenden Sigstore-Bundles. TER und Packagist führen Version 0.1.1.
 Der ursprüngliche Publisher erzeugt Release und Registry-Pakete, endet aber
 mit einer fehlerhaften Verifikationsanweisung. Der korrigierte
 `Verifikationslauf 37964411091
-<https://github.com/netresearch/typo3_http_guard/actions/runs/37964411091>`_
+<https://github.com/lufox-digital/typo3_http_guard/actions/runs/37964411091>`_
 besteht gegen den ursprünglichen Publisher. Seine Veröffentlichungsjobs
 werden übersprungen; kein vorhandenes Asset wird ersetzt. Daraus wird
 kein erfolgreicher Abschluss des ursprünglichen Gesamtworkflows abgeleitet.
@@ -74,7 +74,7 @@ ursprünglichen wiederverwendeten Signierworkflows. Selbst gehostete Runner
 werden abgelehnt. Vertrauenswürdiger Verifier-Code liest die alte
 Releasequelle nur als Paketdaten. Die genaue Prüfung steht in
 `release.yml
-<https://github.com/netresearch/typo3_http_guard/blob/main/.github/workflows/release.yml>`_.
+<https://github.com/lufox-digital/typo3_http_guard/blob/main/.github/workflows/release.yml>`_.
 
 .. _release-provenance-scope:
 

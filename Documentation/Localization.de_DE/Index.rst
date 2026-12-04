@@ -144,7 +144,7 @@ unter :ref:`api-vault`. Für Installation und Betrieb genügt dieses Handbuch.
 .. card-grid::
     :columns: 1
 
-    .. card:: [n] Eine Extension von Netresearch
+    .. card:: [n] Eine Extension von Lufox
 
         .. image:: /Images/netresearch-underline.svg
             :alt:
@@ -152,7 +152,7 @@ unter :ref:`api-vault`. Für Installation und Betrieb genügt dieses Handbuch.
             :class: no-border
 
         Professionelle TYPO3-Entwicklung, Integration und Beratung
-        von der Netresearch DTT GmbH.
+        von der Lufox Digital GmbH.
 
-        .. card-footer:: `netresearch.de <https://www.netresearch.de>`__
+        .. card-footer:: `lufox.de <https://www.lufox.de/>`__
             :button-style: btn btn-secondary stretched-link

@@ -55,7 +55,7 @@ Kriterienfehler ist kein bestandenes Ergebnis. Bereits vorhandene passende
 Nachweise werden nicht als neu implementierte Korrektur ausgegeben.
 Das Inventar und spätere Entscheidungen liegen im
 `Nachweisverzeichnis
-<https://github.com/netresearch/typo3_http_guard/tree/main/Build/Reports/Assessment/completion>`_.
+<https://github.com/lufox-digital/typo3_http_guard/tree/main/Build/Reports/Assessment/completion>`_.
 Neue Nachweise ergänzen Quelle und Ergebnis; sie überschreiben keine
 alten Rohdaten oder Katalogdefinitionen.
 Die unveränderte Inventardatei im Nachweisverzeichnis hat den SHA-256-Hash
@@ -209,7 +209,7 @@ unabhängigen Zufallsstichproben. Der Nachweis trennt Root-Testbytes von
 ergänzter Aufräuminstrumentierung.
 
 Der benannte `GitHub-Referenzlauf
-<https://github.com/netresearch/typo3_http_guard/actions/runs/38000922527>`_
+<https://github.com/lufox-digital/typo3_http_guard/actions/runs/38000922527>`_
 misst **0,604912 ms p95 bei einer Grenze von 2 ms**: 500 Messungen nach 30
 Aufwärmungen, 64 IPv6-Adressen und 128 Profile auf Ubuntu 24.04/AMD EPYC
 7763/PHP 8.5.11/Core 14.3.8/Guzzle 8.2.0, ohne DNS-, Netzwerk- oder Logzeit.
