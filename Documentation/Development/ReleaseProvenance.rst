@@ -48,6 +48,8 @@ these commands do not install or execute the extension archive.
         --dir http-guard-0.1.1
     cd http-guard-0.1.1
 
+Releases published before the organisation rename on 2026-12-04, such as v0.1.1, carry the old signer identity ``https://github.com/netresearch/...``, so the identity below rejects them. Do not widen it to the old name: ``netresearch`` is now another organisation. Verify such a release with ``gh attestation verify <file> --owner netresearch --format json`` and check that ``.[].verificationResult.signature.certificate.sourceRepositoryOwnerIdentifier`` is ``151247``, the immutable ID of our organisation.
+
 .. code-block:: bash
     :caption: Verify the ZIP and signed checksum manifest
 

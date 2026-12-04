@@ -6,18 +6,18 @@ rules:
       policies:
         # Netresearch's maintained reusable workflow contracts follow main.
         # Third-party actions, including actions/*, remain fully SHA-pinned.
-        'netresearch/.github/.github/workflows/auto-merge-deps.yml': ref-pin
-        'netresearch/.github/.github/workflows/php-ci.yml': ref-pin
-        'netresearch/.github/.github/workflows/lint-workflows.yml': ref-pin
-        'netresearch/.github/.github/workflows/dco.yml': ref-pin
-        'netresearch/.github/.github/workflows/codeql.yml': ref-pin
-        'netresearch/.github/.github/workflows/dependency-review.yml': ref-pin
-        'netresearch/.github/.github/workflows/scorecard.yml': ref-pin
-        'netresearch/.github/.github/workflows/betterleaks.yml': ref-pin
-        'netresearch/.github/.github/workflows/pr-quality.yml': ref-pin
-        'netresearch/typo3-ci-workflows/.github/workflows/docs.yml': ref-pin
-        'netresearch/typo3-ci-workflows/.github/workflows/security.yml': ref-pin
-        'netresearch/typo3-ci-workflows/.github/workflows/release-gate.yml': ref-pin
-        'netresearch/typo3-ci-workflows/.github/workflows/release-typo3-extension.yml': ref-pin
-        'netresearch/typo3-ci-workflows/.github/workflows/publish-to-ter.yml': ref-pin
+        'lufox-digital/.github/.github/workflows/auto-merge-deps.yml': ref-pin
+        'lufox-digital/.github/.github/workflows/php-ci.yml': ref-pin
+        'lufox-digital/.github/.github/workflows/lint-workflows.yml': ref-pin
+        'lufox-digital/.github/.github/workflows/dco.yml': ref-pin
+        'lufox-digital/.github/.github/workflows/codeql.yml': ref-pin
+        'lufox-digital/.github/.github/workflows/dependency-review.yml': ref-pin
+        'lufox-digital/.github/.github/workflows/scorecard.yml': ref-pin
+        'lufox-digital/.github/.github/workflows/betterleaks.yml': ref-pin
+        'lufox-digital/.github/.github/workflows/pr-quality.yml': ref-pin
+        'lufox-digital/typo3-ci-workflows/.github/workflows/docs.yml': ref-pin
+        'lufox-digital/typo3-ci-workflows/.github/workflows/security.yml': ref-pin
+        'lufox-digital/typo3-ci-workflows/.github/workflows/release-gate.yml': ref-pin
+        'lufox-digital/typo3-ci-workflows/.github/workflows/release-typo3-extension.yml': ref-pin
+        'lufox-digital/typo3-ci-workflows/.github/workflows/publish-to-ter.yml': ref-pin
         '*': hash-pin

@@ -47,6 +47,8 @@ installieren und starten keine Extension-Dateien.
         --dir http-guard-0.1.1
     cd http-guard-0.1.1
 
+Releases vor der Umbenennung der Organisation am 2026-12-04, etwa v0.1.1, tragen die alte Signatur-Identität ``https://github.com/netresearch/...``; die Identität unten lehnt sie ab. Nicht auf den alten Namen erweitern: ``netresearch`` gehört jetzt einer anderen Organisation. Ein solches Release mit ``gh attestation verify <datei> --owner netresearch --format json`` prüfen und kontrollieren, dass ``.[].verificationResult.signature.certificate.sourceRepositoryOwnerIdentifier`` gleich ``151247`` ist, die unveränderliche ID unserer Organisation.
+
 .. code-block:: bash
     :caption: ZIP-Signatur und signiertes Checksum-Manifest prüfen
 
