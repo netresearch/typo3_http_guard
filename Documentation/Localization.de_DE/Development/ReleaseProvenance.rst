@@ -43,21 +43,23 @@ installieren und starten keine Extension-Dateien.
     :caption: Vorhandene v0.1.1-Assets herunterladen
 
     gh release download v0.1.1 \
-        --repo netresearch/typo3_http_guard \
+        --repo lufox-digital/typo3_http_guard \
         --dir http-guard-0.1.1
     cd http-guard-0.1.1
+
+Releases vor der Umbenennung der Organisation am 2026-12-04, etwa v0.1.1, tragen die alte Signatur-Identität ``https://github.com/netresearch/...``; die Identität unten lehnt sie ab. Nicht auf den alten Namen erweitern: ``netresearch`` gehört jetzt einer anderen Organisation. Ein solches Release mit ``gh attestation verify <datei> --owner netresearch --format json`` prüfen und kontrollieren, dass ``.[].verificationResult.signature.certificate.sourceRepositoryOwnerIdentifier`` gleich ``151247`` ist, die unveränderliche ID unserer Organisation.
 
 .. code-block:: bash
     :caption: ZIP-Signatur und signiertes Checksum-Manifest prüfen
 
     cosign verify-blob \
         --bundle nr-http-guard-0.1.1.zip.sigstore.json \
-        --certificate-identity "https://github.com/netresearch/typo3-ci-workflows/.github/workflows/release-typo3-extension.yml@refs/heads/main" \
+        --certificate-identity "https://github.com/lufox-digital/typo3-ci-workflows/.github/workflows/release-typo3-extension.yml@refs/heads/main" \
         --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
         nr-http-guard-0.1.1.zip
     cosign verify-blob \
         --bundle checksums.txt.sigstore.json \
-        --certificate-identity "https://github.com/netresearch/typo3-ci-workflows/.github/workflows/release-typo3-extension.yml@refs/heads/main" \
+        --certificate-identity "https://github.com/lufox-digital/typo3-ci-workflows/.github/workflows/release-typo3-extension.yml@refs/heads/main" \
         --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
         checksums.txt
     sha256sum --strict --check checksums.txt

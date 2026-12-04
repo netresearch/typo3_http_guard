@@ -100,7 +100,7 @@ jobs:
   required-checks:
     needs: verify-tag
     if: github.event_name == 'push'
-    uses: netresearch/typo3-ci-workflows/.github/workflows/release-gate.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/release-gate.yml@main
     permissions:
       contents: read
       actions: read
@@ -112,7 +112,7 @@ jobs:
   release:
     needs: [verify-tag, required-checks]
     if: github.event_name == 'push'
-    uses: netresearch/typo3-ci-workflows/.github/workflows/release-typo3-extension.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/release-typo3-extension.yml@main
     permissions:
       contents: write
       id-token: write

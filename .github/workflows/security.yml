@@ -15,7 +15,7 @@ permissions:
 jobs:
   pr-quality:
     if: github.event_name == 'pull_request'
-    uses: netresearch/.github/.github/workflows/pr-quality.yml@main
+    uses: lufox-digital/.github/.github/workflows/pr-quality.yml@main
     permissions:
       contents: read
       pull-requests: write
@@ -25,7 +25,7 @@ jobs:
       auto-approve-message: >-
         Automated approval for a repository maintainer PR. The separate CI, Verification and Security gates must pass before merge. This is not independent human security approval. See the [documented controls](https://github.com/netresearch/typo3_http_guard/blob/${{ github.event.pull_request.head.sha }}/Documentation/Development/Assessment.rst).
   dependency-audit-and-sast:
-    uses: netresearch/typo3-ci-workflows/.github/workflows/security.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/security.yml@main
     permissions:
       contents: read
       security-events: write
@@ -41,7 +41,7 @@ jobs:
     needs:
       - fixture-integrity
   secret-scanning:
-    uses: netresearch/.github/.github/workflows/betterleaks.yml@main
+    uses: lufox-digital/.github/.github/workflows/betterleaks.yml@main
     permissions:
       contents: read
       security-events: write
