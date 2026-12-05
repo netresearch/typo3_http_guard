@@ -22,7 +22,7 @@
 
 <!-- Row 2: Verified security report and release provenance -->
 <p align="center">
-  <a href="https://securityscorecards.dev/viewer/?uri=github.com/netresearch/typo3_http_guard"><img src="https://api.securityscorecards.dev/projects/github.com/netresearch/typo3_http_guard/badge" alt="OpenSSF Scorecard report"></a>
+  <a href="https://securityscorecards.dev/viewer/?uri=github.com/lufox-digital/typo3_http_guard"><img src="https://api.securityscorecards.dev/projects/github.com/lufox-digital/typo3_http_guard/badge" alt="OpenSSF Scorecard report"></a>
   <a href="https://github.com/lufox-digital/typo3_http_guard/actions/runs/37964411091"><img src="https://img.shields.io/badge/provenance-v0.1.1%20verified-blue.svg" alt="v0.1.1 archive provenance and signature verification"></a>
 </p>
 
